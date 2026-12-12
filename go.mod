@@ -1,8 +1,6 @@
 module github.com/volvlabs/nebularcore
 
-go 1.24.0
-
-toolchain go1.24.10
+go 1.25
 
 require (
 	cloud.google.com/go/storage v1.50.0
@@ -124,7 +122,7 @@ require (
 	github.com/jinzhu/now v1.1.5 // indirect
 	github.com/jmespath/go-jmespath v0.4.0 // indirect
 	github.com/json-iterator/go v1.1.12 // indirect
-	github.com/klauspost/compress v1.17.9 // indirect
+	github.com/klauspost/compress v1.20.2 // indirect
 	github.com/klauspost/cpuid/v2 v2.2.7 // indirect
 	github.com/leodido/go-urn v1.4.0 // indirect
 	github.com/lib/pq v1.10.9 // indirect
